@@ -1,4 +1,4 @@
-# Windows Server 2022, Active Directory and Group Policy Lab
+## Windows Server 2022, Active Directory and Group Policy Lab
 
 ## Overview
 
